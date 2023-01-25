@@ -11,13 +11,66 @@ Dit was mijn versie:
 [Debriefing funda](https://github.com/Stefan-Espant/funda-detail-page/files/10500153/debriefing_210x297.pdf)
 
 ## Ontwerpen
-Voor het ontwerpen begon ik met het maken van diverse schetsen.
-
+Voor het ontwerpen begon ik met het maken van diverse schetsen.<br>
+De eerste schetsen waren voor de iconen. Ik wilde de atomic design methode hateren om eerst een reeks iconen te ontwerpen voor mijn interface.
+<br>
+<img width="202" alt="Schermafbeelding 2023-01-25 om 16 21 55" src="https://user-images.githubusercontent.com/89298385/214603011-520371fb-3488-474b-a949-d220ea26d8c4.png">
+<br><br>
+Vervolgens ontwierp ik voor mobiel een visuele impressie.<br>
+Het doel was mobile-first te hanteren, zodoende begon dat ook tijdens de ontwerpfase.
+<br>
+<img width="150" alt="Schermafbeelding 2023-01-25 om 16 21 51" src="https://user-images.githubusercontent.com/89298385/214603002-00032a89-f30b-40e3-baf0-f2920351d0bc.png">
+<br><br>
+Daarna maakte ik een ontwerp voor tablet.<br>
+Mobile-first is stap voor stap een groter ontwerp maken.
+<br>
+<img width="197" alt="Schermafbeelding 2023-01-25 om 16 21 47" src="https://user-images.githubusercontent.com/89298385/214602993-ad59bf11-328b-48e5-af42-911db58f538f.png">
+<br><br>
+Tot slot maakte ik ook twee schetsen voor een desktop variant. Omdat het huidige ontwerp er relatief vrij statisch eruit zag, maakte ik deze meer `fluid` en dynamisch met diverse vlakken die overlapte. Dit zou uiteindelijk terug keren in de code.
+<br>
+<img width="443" alt="Schermafbeelding 2023-01-25 om 16 22 04" src="https://user-images.githubusercontent.com/89298385/214603017-80e18229-b7a2-475e-aded-f46545bcdb29.png">
+<br><br>
+Naast de traditionele schetsen maakte ik ook een `breakdownschets` met blokken hoe het er in code eruit zou komen te zien.<br>
+Ik maak het semantisch door middel van unieke waardes. tevens gaf ik met de kleur geel aan welke `media-query` daaraan verbonden was.
+<br>
+<img width="800" alt="Schermafbeelding 2023-01-25 om 16 22 21" src="https://user-images.githubusercontent.com/89298385/214603025-df9c6792-bb82-42db-a19b-9fdb168b3c79.png">
 
 
 ## Bouwen
 
+### html
+De html was een pagina met content en informatie over een pand wat te koop staan.<br>
+Deze sprint ontdekte ik een aantal nieuwe elementen. De description list `<dl>`, de description title `<dt>` & tot slot de description detail `<dd>`. Deze had ik gebruikt voor de kermerken van het huis, oftewel de USP wat dit perceel uniek maakt.
+<br>
+Hieronder een voorbeeld hoe dat in de code eruit ziet:
 
+```html
+        <section class="features">
+            <h2>Kenmerken</h2>
+            <article>
+                <h3>Overdracht</h3>
+                <dl>
+                    <dt>Vraagprijs</dt>
+                    <dd>€ 700.000 kosten koper</dd>
+                    <dt>Vraagprijs per m²</dt>
+                    <dd>€ 3.608</dd>
+
+
+                    <dt>Aangeboden sinds</dt>
+                    <dd>10 januari 2023</dd>
+                    <dt>Status</dt>
+                    <dd>Beschikbaar</dd>
+                    <dt>Aanvaarding</dt>
+                    <dd>In overleg</dd>
+                </dl>
+            </article>
+```
+
+### css
+Voor de css begon ik gelijk met een sectie voor alle `custom-properties` om herhaling in mijn code te voorkomen.<br>
+Zo heb ik een aantal properties gemaakt voor: animaties, kleuren & ruimtes. 
+
+Zie hieronder het resultaat:
 
 ```css
 * {
@@ -76,15 +129,30 @@ Voor het ontwerpen begon ik met het maken van diverse schetsen.
   --w-quarter: 25vw;
 }
 
-
 ::selection {
   background-color: rgba(247, 161, 0, 0.33);
   color: var(--c-invert);
 }
 ```
 
+Ook had ik wat Javascript aangemaakt in mijn project. <br>
+Zo had ik een aantal instellingen geschreven voor twee dialogs, een carousel met thumbnails en een script voor een kleurcontrast button.
+Zie hieronder het voorbeeld:
+
+```js
+// Button for increasing contrast
+
+const increaseContrast = document.querySelector('body')
+const contrastButton = document.querySelector('#contrast-increaser')
+
+contrastButton.addEventListener('click', () => {
+    increaseContrast.classList.toggle('increase-contrast');
+})
+```
+
 ## Integreren
 
+Voor deze sprint heb ik circa 25 workflows gedraaid.
 
 ## Testen
 Voor het testen heb ik gebruik gemaakt van de tool Google Lighthouse. 
