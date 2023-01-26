@@ -12,7 +12,7 @@ Dit was mijn versie:
 
 ## Ontwerpen
 Voor het ontwerpen begon ik met het maken van diverse schetsen.<br>
-De eerste schetsen waren voor de iconen. Ik wilde de atomic design methode hateren om eerst een reeks iconen te ontwerpen voor mijn interface.
+De eerste schetsen waren voor de iconen. Ik wilde de atomic design methode hanteren om eerst een reeks iconen te ontwerpen voor mijn interface.
 <br>
 <img width="202" alt="Schermafbeelding 2023-01-25 om 16 21 55" src="https://user-images.githubusercontent.com/89298385/214603011-520371fb-3488-474b-a949-d220ea26d8c4.png">
 <br><br>
