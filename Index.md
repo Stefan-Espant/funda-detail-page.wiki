@@ -156,7 +156,19 @@ Voor deze sprint heb ik circa 25 workflows gedraaid.
 
 ## Testen
 Voor het testen heb ik gebruik gemaakt van de tool Google Lighthouse. 
-Daaruit kwamen de volgende foutmeldingen eruit:
+Daaruit kwamen de volgende score eruit:
+
+<img width="440" alt="Schermafbeelding 2023-01-26 om 11 46 03" src="https://user-images.githubusercontent.com/89298385/214817579-bc0885c2-dcff-401c-96b9-fd87b0987d11.png">
+
+Het bleek dat het kleurcontrast niet aan het WCAG AAA-niveau.
+Daarop onderzocht ik de kleuren met het programma Color Contrast Analyzer.
+
+<img width="480" alt="Schermafbeelding 2023-01-26 om 10 09 28" src="https://user-images.githubusercontent.com/89298385/214817785-e7060b24-5be5-4f64-8178-56d07ae61fa3.png">
+
+<img width="480" alt="Schermafbeelding 2023-01-26 om 10 08 52" src="https://user-images.githubusercontent.com/89298385/214817772-442f8b14-6446-4b4f-9d89-85e032a41bc0.png">
+
+
+
 
 Ook had ik mijn site door de html validator gehaald. Daar kwamen voornamelijk een reeks waarschuwingen en een bak informatie uit.
 De enige fout was een dubbele attribuut van de `buttons`
