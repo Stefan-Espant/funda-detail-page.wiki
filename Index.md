@@ -163,9 +163,15 @@ Daaruit kwamen de volgende score eruit:
 Het bleek dat het kleurcontrast niet aan het WCAG AAA-niveau.
 Daarop onderzocht ik de kleuren met het programma Color Contrast Analyzer.
 
-<img width="480" alt="Schermafbeelding 2023-01-26 om 10 09 28" src="https://user-images.githubusercontent.com/89298385/214817785-e7060b24-5be5-4f64-8178-56d07ae61fa3.png">
+<img width="320" alt="Schermafbeelding 2023-01-26 om 10 09 28" src="https://user-images.githubusercontent.com/89298385/214817785-e7060b24-5be5-4f64-8178-56d07ae61fa3.png">
+<img width="320" alt="Schermafbeelding 2023-01-26 om 10 08 52" src="https://user-images.githubusercontent.com/89298385/214817772-442f8b14-6446-4b4f-9d89-85e032a41bc0.png">
+<br>
+Dit wist ik op te lossen met nieuwe kleurwaardes:
+<br>
 
-<img width="480" alt="Schermafbeelding 2023-01-26 om 10 08 52" src="https://user-images.githubusercontent.com/89298385/214817772-442f8b14-6446-4b4f-9d89-85e032a41bc0.png">
+<img width="320" alt="Schermafbeelding 2023-01-26 om 12 06 03" src="https://user-images.githubusercontent.com/89298385/214820981-14f42dd5-91c3-4bac-9143-b07593db70fd.png">
+
+<img width="320" alt="Schermafbeelding 2023-01-26 om 12 06 13" src="https://user-images.githubusercontent.com/89298385/214820997-42b77ef2-e5fe-4430-9d41-a7b63c36e087.png">
 
 
 
